@@ -8,6 +8,7 @@ A simple Bash script to monitor Linux server performance.
 - Disk Usage
 - Top Processes (CPU & Memory)
 - OS Info, Uptime, Load Average
+- project url  https://github.com/PavanKharsane/server-stats-script.git
 
 ## Usage
 ```bash
