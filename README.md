@@ -1,0 +1,15 @@
+# Server Stats Script
+
+A simple Bash script to monitor Linux server performance.
+
+## Features
+- CPU Usage
+- Memory Usage
+- Disk Usage
+- Top Processes (CPU & Memory)
+- OS Info, Uptime, Load Average
+
+## Usage
+```bash
+chmod +x server-stats.sh
+./server-stats.sh
